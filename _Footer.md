@@ -1,0 +1,3 @@
+<p align="center">
+<a href="https://github.com/ernolf/twofactor_oath"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ernolf/twofactor_oath@main/img/app.svg"><img src="https://cdn.jsdelivr.net/gh/ernolf/twofactor_oath@main/img/app-dark.svg" width="24" align="absmiddle" alt="Two-Factor OATH"></picture></a> &nbsp;© 2026 [ernolf] Raphael Gradenwitz &nbsp;·&nbsp; <a href="https://github.com/ernolf/twofactor_oath/blob/main/LICENSES/AGPL-3.0-or-later.txt">AGPL-3.0-or-later</a> &nbsp;·&nbsp; <a href="https://github.com/ernolf/twofactor_oath/issues">Report an issue</a>
+</p>
