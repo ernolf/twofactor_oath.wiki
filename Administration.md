@@ -38,6 +38,22 @@ Managed users see a note pointing them to their administrator instead of the sel
 
 ![A managed user's personal security settings: the OATH section shows a note that the token is administrator-managed](images/personal-managed.png)
 
+## 🚫 Backup codes for managed users
+
+Available from version 0.5.0.
+
+Nextcloud backup codes are a second factor of their own. A user who generated them can sign in with their password and a backup code, without the token. Where tokens are handed out for a period and returned afterwards, as in a company or a school, returning the token then does not end the access. The backup codes app ships with Nextcloud and can be neither disabled nor restricted to groups.
+
+Switch on **Managed users may not use backup codes** below the group selectors to close that gap. Since this deletes codes, switching it on asks for confirmation first. While it is on:
+
+- The backup codes managed users already have are deleted, at once for the current members and at the next password login for anyone who becomes managed later, for example through a directory group.
+- The backup code section disappears from the personal settings of managed users, and generating new codes is refused.
+- The reminder to generate backup codes is withdrawn and not sent again.
+
+Administrators are never managed, so their own backup codes stay. Switching the setting off deletes nothing further and restores nothing: managed users can generate new codes, and the reminder comes back only for a user who registers a second factor again.
+
+A managed user who loses the token then has no way to sign in alone; the administrator provisions a new one (see [[Bulk provisioning]]).
+
 ## 🧳 Guest accounts
 
 The [guests app](https://apps.nextcloud.com/apps/guests) restricts guests to a whitelist of apps, and `twofactor_oath` is not on it by default: a guest opening the OTP setup gets "Could not start OTP setup". Add `twofactor_oath` to the allowed apps under **Settings → Guests**, and guests enroll like any other user. If the guests app is set to use a hash of the email as user ID, the account label defaults to the email address instead of the hash.

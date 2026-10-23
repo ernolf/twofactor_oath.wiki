@@ -100,6 +100,8 @@ Only the last two methods are phishing-resistant, because the authentication is 
 
 Keep Nextcloud backup codes enabled alongside OATH, so a user who loses the token can still recover. For admin-managed accounts, the administrator can re-provision a lost token.
 
+Where the token itself is the permission, handed out for a period and returned afterwards, backup codes would outlive it. For that case, forbid them for managed users (see [Backup codes for managed users](Administration#-backup-codes-for-managed-users)); a lost token is then replaced by the administrator.
+
 ## ➡️ Next
 
 [[Comparison with other providers]]
